@@ -1,0 +1,14 @@
+C:\Users\matej\VISUAL STUDIO 2022\C#\KeyloggerProject\KeyloggerProject\bin\Debug\net9.0\KeyloggerProject.exe
+C:\Users\matej\VISUAL STUDIO 2022\C#\KeyloggerProject\KeyloggerProject\bin\Debug\net9.0\KeyloggerProject.deps.json
+C:\Users\matej\VISUAL STUDIO 2022\C#\KeyloggerProject\KeyloggerProject\bin\Debug\net9.0\KeyloggerProject.runtimeconfig.json
+C:\Users\matej\VISUAL STUDIO 2022\C#\KeyloggerProject\KeyloggerProject\bin\Debug\net9.0\KeyloggerProject.dll
+C:\Users\matej\VISUAL STUDIO 2022\C#\KeyloggerProject\KeyloggerProject\bin\Debug\net9.0\KeyloggerProject.pdb
+C:\Users\matej\VISUAL STUDIO 2022\C#\KeyloggerProject\KeyloggerProject\obj\Debug\net9.0\KeyloggerProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\VISUAL STUDIO 2022\C#\KeyloggerProject\KeyloggerProject\obj\Debug\net9.0\KeyloggerProject.AssemblyInfoInputs.cache
+C:\Users\matej\VISUAL STUDIO 2022\C#\KeyloggerProject\KeyloggerProject\obj\Debug\net9.0\KeyloggerProject.AssemblyInfo.cs
+C:\Users\matej\VISUAL STUDIO 2022\C#\KeyloggerProject\KeyloggerProject\obj\Debug\net9.0\KeyloggerProject.csproj.CoreCompileInputs.cache
+C:\Users\matej\VISUAL STUDIO 2022\C#\KeyloggerProject\KeyloggerProject\obj\Debug\net9.0\KeyloggerProject.dll
+C:\Users\matej\VISUAL STUDIO 2022\C#\KeyloggerProject\KeyloggerProject\obj\Debug\net9.0\refint\KeyloggerProject.dll
+C:\Users\matej\VISUAL STUDIO 2022\C#\KeyloggerProject\KeyloggerProject\obj\Debug\net9.0\KeyloggerProject.pdb
+C:\Users\matej\VISUAL STUDIO 2022\C#\KeyloggerProject\KeyloggerProject\obj\Debug\net9.0\KeyloggerProject.genruntimeconfig.cache
+C:\Users\matej\VISUAL STUDIO 2022\C#\KeyloggerProject\KeyloggerProject\obj\Debug\net9.0\ref\KeyloggerProject.dll
